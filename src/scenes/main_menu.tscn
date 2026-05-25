@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://byumg2cuk8u7o"]
+
+[ext_resource type="FontFile" uid="uid://dfjswijxqovn2" path="res://fonts/Ubuntu-Regular.ttf" id="2_bqqt6"]
+
+[sub_resource type="GDScript" id="GDScript_l6cm7"]
+script/source = "extends Control
+
+
+
+func _on_button_button_up() -> void:
+	get_tree().change_scene_to_file(\"res://scenes/main.tscn\")
+"
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wu84c"]
+bg_color = Color(1, 1, 1, 1)
+
+[node name="MainMenu" type="Control" unique_id=1883477891]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = SubResource("GDScript_l6cm7")
+
+[node name="TextEdit" type="TextEdit" parent="." unique_id=769222107]
+layout_mode = 0
+offset_left = 296.0
+offset_top = 94.0
+offset_right = 1053.0
+offset_bottom = 218.0
+theme_override_colors/font_color = Color(3.7230246e-05, 3.7230428e-05, 3.7230297e-05, 1)
+theme_override_fonts/font = ExtResource("2_bqqt6")
+theme_override_font_sizes/font_size = 67
+theme_override_styles/normal = SubResource("StyleBoxFlat_wu84c")
+text = "my hiragana game"
+
+[node name="Button" type="Button" parent="." unique_id=1619952400]
+layout_mode = 0
+offset_left = 365.0
+offset_top = 251.0
+offset_right = 788.0
+offset_bottom = 333.0
+theme_override_font_sizes/font_size = 60
+text = "Play"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=428590427]
+position = Vector2(577, 322)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=751713013]
+layer = -1
+follow_viewport_enabled = true
+follow_viewport_scale = 210.876
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1010535395]
+offset_right = 1156.0
+offset_bottom = 650.0
+
+[connection signal="button_up" from="Button" to="." method="_on_button_button_up"]
