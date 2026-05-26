@@ -1,0 +1,172 @@
+[gd_scene format=3 uid="uid://cidejrv6mgjp7"]
+
+[ext_resource type="Texture2D" uid="uid://bao7726k5d6wo" path="res://assets/greentick.png" id="1_gdfks"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qafkd"]
+bg_color = Color(1, 1, 1, 1)
+
+[node name="PickLine" type="Control" unique_id=1505491564]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2126609014]
+follow_viewport_enabled = true
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=475650029]
+offset_right = 1158.0
+offset_bottom = 662.0
+
+[node name="TextEdit" type="TextEdit" parent="CanvasLayer/ColorRect" unique_id=1155879511]
+layout_mode = 0
+offset_left = 294.0
+offset_top = 43.0
+offset_right = 1017.0
+offset_bottom = 199.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_readonly_color = Color(0, 0, 0, 0.5019608)
+theme_override_font_sizes/font_size = 80
+theme_override_styles/read_only = SubResource("StyleBoxFlat_qafkd")
+text = "Pick your lines"
+editable = false
+
+[node name="vowels" type="Button" parent="CanvasLayer/ColorRect" unique_id=624893330]
+layout_mode = 0
+offset_left = 54.0
+offset_top = 178.0
+offset_right = 282.0
+offset_bottom = 263.0
+theme_override_font_sizes/font_size = 50
+text = "Vowels"
+
+[node name="Greentick" type="Sprite2D" parent="CanvasLayer/ColorRect/vowels" unique_id=833090962]
+z_index = 10
+position = Vector2(286, 44)
+scale = Vector2(0.06302102, 0.0765625)
+texture = ExtResource("1_gdfks")
+
+[node name="k-line" type="Button" parent="CanvasLayer/ColorRect" unique_id=1751017444]
+layout_mode = 0
+offset_left = 422.0
+offset_top = 183.0
+offset_right = 650.0
+offset_bottom = 268.0
+theme_override_font_sizes/font_size = 50
+text = "K-Line"
+
+[node name="Greentick" type="Sprite2D" parent="CanvasLayer/ColorRect/k-line" unique_id=498950841]
+z_index = 10
+position = Vector2(286, 44)
+scale = Vector2(0.06302102, 0.0765625)
+texture = ExtResource("1_gdfks")
+
+[node name="s-line" type="Button" parent="CanvasLayer/ColorRect" unique_id=335527484]
+layout_mode = 0
+offset_left = 788.0
+offset_top = 182.0
+offset_right = 1016.0
+offset_bottom = 267.0
+theme_override_font_sizes/font_size = 50
+text = "S-Line"
+
+[node name="Greentick" type="Sprite2D" parent="CanvasLayer/ColorRect/s-line" unique_id=965982936]
+z_index = 10
+position = Vector2(286, 44)
+scale = Vector2(0.06302102, 0.0765625)
+texture = ExtResource("1_gdfks")
+
+[node name="t-line" type="Button" parent="CanvasLayer/ColorRect" unique_id=1551581490]
+layout_mode = 0
+offset_left = 57.0
+offset_top = 325.0
+offset_right = 285.0
+offset_bottom = 410.0
+theme_override_font_sizes/font_size = 50
+text = "T-Line"
+
+[node name="Greentick" type="Sprite2D" parent="CanvasLayer/ColorRect/t-line" unique_id=1084636555]
+z_index = 10
+position = Vector2(286, 44)
+scale = Vector2(0.06302102, 0.0765625)
+texture = ExtResource("1_gdfks")
+
+[node name="n-line" type="Button" parent="CanvasLayer/ColorRect" unique_id=54015958]
+layout_mode = 0
+offset_left = 423.0
+offset_top = 330.0
+offset_right = 651.0
+offset_bottom = 415.0
+theme_override_font_sizes/font_size = 50
+text = "N-Line"
+
+[node name="Greentick" type="Sprite2D" parent="CanvasLayer/ColorRect/n-line" unique_id=448789566]
+z_index = 10
+position = Vector2(286, 44)
+scale = Vector2(0.06302102, 0.0765625)
+texture = ExtResource("1_gdfks")
+
+[node name="h-line" type="Button" parent="CanvasLayer/ColorRect" unique_id=1432816828]
+layout_mode = 0
+offset_left = 788.0
+offset_top = 335.0
+offset_right = 1016.0
+offset_bottom = 420.0
+theme_override_font_sizes/font_size = 50
+text = "H-Line"
+
+[node name="Greentick" type="Sprite2D" parent="CanvasLayer/ColorRect/h-line" unique_id=330802049]
+z_index = 10
+position = Vector2(286, 44)
+scale = Vector2(0.06302102, 0.0765625)
+texture = ExtResource("1_gdfks")
+
+[node name="m-line" type="Button" parent="CanvasLayer/ColorRect" unique_id=291529360]
+layout_mode = 0
+offset_left = 54.0
+offset_top = 469.0
+offset_right = 282.0
+offset_bottom = 554.0
+theme_override_font_sizes/font_size = 50
+text = "M-Line"
+
+[node name="Greentick" type="Sprite2D" parent="CanvasLayer/ColorRect/m-line" unique_id=445534234]
+z_index = 10
+position = Vector2(286, 44)
+scale = Vector2(0.06302102, 0.0765625)
+texture = ExtResource("1_gdfks")
+
+[node name="y-line" type="Button" parent="CanvasLayer/ColorRect" unique_id=286028246]
+layout_mode = 0
+offset_left = 422.0
+offset_top = 469.0
+offset_right = 650.0
+offset_bottom = 554.0
+theme_override_font_sizes/font_size = 50
+text = "Y-Line"
+
+[node name="Greentick" type="Sprite2D" parent="CanvasLayer/ColorRect/y-line" unique_id=1932815123]
+z_index = 10
+position = Vector2(286, 44)
+scale = Vector2(0.06302102, 0.0765625)
+texture = ExtResource("1_gdfks")
+
+[node name="r-line" type="Button" parent="CanvasLayer/ColorRect" unique_id=744828927]
+layout_mode = 0
+offset_left = 789.0
+offset_top = 468.0
+offset_right = 1017.0
+offset_bottom = 553.0
+theme_override_font_sizes/font_size = 50
+text = "R-Line"
+
+[node name="Greentick" type="Sprite2D" parent="CanvasLayer/ColorRect/r-line" unique_id=69640101]
+z_index = 10
+position = Vector2(286, 44)
+scale = Vector2(0.06302102, 0.0765625)
+texture = ExtResource("1_gdfks")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=113850010]
+position = Vector2(568, 341)
